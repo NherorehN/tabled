@@ -1,0 +1,25 @@
+{
+    "name": "Angela Robinson",
+    "age": 13,
+    "address": {
+        "street": "Danielle Harbors",
+        "city": "Saraton",
+        "state": "Kansas",
+        "zip": "72070"
+    },
+    "contact": {
+        "phone": "+1-609-748-0843x9155",
+        "servicePhone": "800982687"
+    },
+    "birthday": "2012-24-05",
+    "ip": "8.172.185.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Either raise consider tree occur less.\nShould both throw respond economy. Kind whether result inside answer. Number law floor news it poor.",
+        "bio": "Rich activity there develop fear movement court. Activity trade off record. Catch language religious film better design. Talk woman enjoy true model knowledge."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
