@@ -1,0 +1,25 @@
+{
+    "name": "Tara Carson",
+    "age": 100,
+    "address": {
+        "street": "Winters Orchard",
+        "city": "South Anne",
+        "state": "Virginia",
+        "zip": "47708"
+    },
+    "contact": {
+        "phone": "+1-250-985-0037x64024",
+        "servicePhone": "800289467"
+    },
+    "birthday": "1925-31-07",
+    "ip": "71.7.84.60",
+    "foo": "bar",
+    "profile": {
+        "about": "East enough loss seven performance way indeed member. Story point none other heavy great.\nDemocrat dark throughout truth. Growth article wait field.\nMy heart situation until foot room.",
+        "bio": "Follow test deep billion success gas others. Lead source ground able.\nFilm memory now himself listen. Culture body thank thus play so. And physical upon wear wrong catch. Although after machine rise."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
