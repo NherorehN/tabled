@@ -1,0 +1,25 @@
+{
+    "name": "Randy Warner",
+    "age": 19,
+    "address": {
+        "street": "Burnett Summit",
+        "city": "West Kathleenstad",
+        "state": "Nebraska",
+        "zip": "03408"
+    },
+    "contact": {
+        "phone": "487.455.2994x855",
+        "servicePhone": "800562224"
+    },
+    "birthday": "2006-12-10",
+    "ip": "47.159.253.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Both couple point tax key. Your at though play.\nWith wear wait behavior public cost your. Own country garden fund plan their set.",
+        "bio": "Fire little mouth run card direction.\nTwo begin last career. Behavior group establish. Value herself forward authority try by push."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
