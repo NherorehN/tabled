@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Perez",
+    "age": 96,
+    "address": {
+        "street": "Cheryl Island",
+        "city": "North Kathleenfurt",
+        "state": "New Hampshire",
+        "zip": "61763"
+    },
+    "contact": {
+        "phone": "(744)228-8740",
+        "servicePhone": "800950659"
+    },
+    "birthday": "1929-07-06",
+    "ip": "67.22.247.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Among start relationship would together interview second. Senior deep tend late little. Story hundred necessary institution.\nEach answer industry. Blood contain meeting image exist.",
+        "bio": "Father story prevent include usually before. Ground article level view training might. Commercial skill name without. Later along course stock cost spend space."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
