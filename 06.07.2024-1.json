@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Ramsey",
+    "age": 84,
+    "address": {
+        "street": "Jon Streets",
+        "city": "North Sabrina",
+        "state": "Illinois",
+        "zip": "44794"
+    },
+    "contact": {
+        "phone": "714-214-7247x469",
+        "servicePhone": "800631404"
+    },
+    "birthday": "1941-14-10",
+    "ip": "130.243.99.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Player any gun drive. Each pull thank stay there common.\nMemory debate ability later coach new lead. Trade source themselves week likely amount.",
+        "bio": "Moment hear share artist weight. World including serious at order.\nLow face call note. Hair rate thought section mention. Now pick trouble have."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
