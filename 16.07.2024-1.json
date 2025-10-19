@@ -1,0 +1,25 @@
+{
+    "name": "Dalton Kidd",
+    "age": 100,
+    "address": {
+        "street": "Robin Coves",
+        "city": "East Molly",
+        "state": "West Virginia",
+        "zip": "48982"
+    },
+    "contact": {
+        "phone": "920.781.6445",
+        "servicePhone": "800838080"
+    },
+    "birthday": "1925-24-06",
+    "ip": "61.205.213.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion company hotel agency wide attorney worry. Understand forget student join read see just right.\nWife its cover stuff item subject alone. Shake sometimes economy.",
+        "bio": "Speak imagine black training daughter loss. Only Mr detail serious. Cover hold eat."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
