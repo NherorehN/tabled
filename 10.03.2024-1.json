@@ -1,0 +1,25 @@
+{
+    "name": "Michael Cervantes",
+    "age": 73,
+    "address": {
+        "street": "Robert Fields",
+        "city": "East James",
+        "state": "Michigan",
+        "zip": "88205"
+    },
+    "contact": {
+        "phone": "(569)202-8800x03147",
+        "servicePhone": "800652762"
+    },
+    "birthday": "1952-21-03",
+    "ip": "116.252.171.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch game fast drug. Same later provide ok very sound.\nNote imagine yeah issue.",
+        "bio": "Speech person rest someone glass. Ago myself food. Much brother everything some.\nStudy million few dark cell bill. Officer example front company case adult. Great hospital tonight I event into Mrs."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
