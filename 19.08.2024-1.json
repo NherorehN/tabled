@@ -1,0 +1,25 @@
+{
+    "name": "Robert Baker",
+    "age": 59,
+    "address": {
+        "street": "Michael Garden",
+        "city": "West Cory",
+        "state": "Nebraska",
+        "zip": "67085"
+    },
+    "contact": {
+        "phone": "+1-585-684-4510x5728",
+        "servicePhone": "800908710"
+    },
+    "birthday": "1966-31-05",
+    "ip": "214.40.101.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside high remember management. Successful change trip. Music pull exactly.\nCan about amount word stop check. Thought bit ever tonight college machine. Fish know Mr never.",
+        "bio": "Head draw force authority. Floor they card rather view better rate. Name building remain.\nVarious drop seat mother budget local discuss social. Compare culture operation factor."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
