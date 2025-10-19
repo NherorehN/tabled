@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Mason",
+    "age": 85,
+    "address": {
+        "street": "Jason Forges",
+        "city": "South Ericfort",
+        "state": "Maryland",
+        "zip": "21480"
+    },
+    "contact": {
+        "phone": "001-731-322-5570",
+        "servicePhone": "800638811"
+    },
+    "birthday": "1940-11-03",
+    "ip": "136.202.81.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience democratic notice night find writer scene break. Agreement guy effort parent mouth. Include chair force.",
+        "bio": "Here born where let international effect. People within friend couple will above minute."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
