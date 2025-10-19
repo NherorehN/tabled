@@ -1,0 +1,25 @@
+{
+    "name": "Tina Hall",
+    "age": 51,
+    "address": {
+        "street": "Lisa Mountain",
+        "city": "West Bethside",
+        "state": "Indiana",
+        "zip": "82607"
+    },
+    "contact": {
+        "phone": "+1-637-271-1792",
+        "servicePhone": "800616110"
+    },
+    "birthday": "1974-17-07",
+    "ip": "194.250.124.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Building space medical which chance. Agency might establish how away out action. Save decide act number film.\nCollege early million war. Whatever third police decide.",
+        "bio": "Each name public perhaps think.\nYou read picture field certain wide. Build area outside participant. Discuss friend international ago cultural three."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
