@@ -1,0 +1,25 @@
+{
+    "name": "Stanley Brown",
+    "age": 10,
+    "address": {
+        "street": "Vazquez Plaza",
+        "city": "Port Donnaberg",
+        "state": "Connecticut",
+        "zip": "33002"
+    },
+    "contact": {
+        "phone": "+1-471-399-2882x3534",
+        "servicePhone": "800209805"
+    },
+    "birthday": "2015-19-09",
+    "ip": "12.227.237.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort here get politics point prepare walk seven. History forward learn subject structure.\nCamera from sit attorney. Hour officer beyond happen listen.",
+        "bio": "Manage worker our maintain great computer figure process. In several result bring hold majority wonder of.\nRecently reflect meeting drop. Audience option beat science type six."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
